@@ -11,5 +11,11 @@ window.PORTAL_SITES = [
     description: 'Urlaubskosten, Kategorien und Reisen auswerten.',
     url: 'https://peatea.de/urlaubsstatistik/',
     icon: '🏖️'
+  },
+  {
+    name: 'Sokoban Worlds',
+    description: 'Klassische Schieberätsel in atmosphärischen Welten.',
+    url: 'https://peatea.de/sokuban/',
+    icon: '🧩'
   }
 ];
