@@ -17,5 +17,11 @@ window.PORTAL_SITES = [
     description: 'Klassische Schieberätsel in atmosphärischen Welten.',
     url: 'https://peatea.de/sokuban/',
     icon: '🧩'
+  },
+  {
+    name: 'Hausbauprojekt',
+    description: 'Neubau planen, Baukosten kalkulieren und Szenarien vergleichen.',
+    url: 'https://peatea.de/hausbau/',
+    icon: '🏗️'
   }
 ];
